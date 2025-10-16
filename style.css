@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(180deg, #0b193b 0%, #2a4ea2 50%, #e6f0ff 100%);
+  color: #1a1a2e;
+}
+
+
+header {
+  text-align: center;
+  background: #0a2458;
+  color: #ffffff;
+  padding: 25px 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  background: #173a7b;
+}
+
+.tab-btn {
+  background: #173a7b;
+  color: #c6ddff;
+  border: none;
+  padding: 14px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tab-btn.active, .tab-btn:hover {
+  background: #2a5bcc;
+  color: #fff;
+  border-bottom: 3px solid #ffffff;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+section {
+  display: none;
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+section.active {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  color: #1a3c8c;
+  border-left: 6px solid #1a3c8c;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: #2a4ea2;
+  margin-top: 15px;
+}
+
+.task {
+  margin: 15px 0;
+  background: #f4f7ff;
+  border-left: 4px solid #2a4ea2;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+button {
+  background: #1a3c8c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  margin: 5px 3px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background: #2a5bcc;
+  transform: scale(1.05);
+}
+
+input {
+  padding: 8px 10px;
+  margin: 5px 0;
+  border: 1px solid #a1b6e3;
+  border-radius: 8px;
+  width: 95%;
+  background-color: #f8fbff;
+}
+
+#colorBox, #mouseBox {
+  width: 200px;
+  height: 100px;
+  background: linear-gradient(135deg, #2a4ea2, #173a7b);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+#taskList li {
+  background: #f0f5ff;
+  margin: 6px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #2a4ea2;
+}
+
+#taskList li button {
+  background: #dc3545;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
+#errorMsg {
+  color: #d62828;
+  font-weight: 500;
+}
+
+footer {
+  text-align: center;
+  background: #0a2458;
+  color: #cbd8ff;
+  padding: 15px;
+  font-size: 14px;
+}
